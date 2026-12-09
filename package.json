@@ -19,5 +19,9 @@
 	},
 	"devDependencies": {
 		"nodemon": "^1.19.1"
+	},
+	"overrides": {
+		"tar": "^8.0.0",
+		"fsevents": "^1.2.13"
 	}
 }
